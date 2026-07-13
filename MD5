@@ -1,7 +1,7 @@
-51ee84a28b484d4947ec0e0df10da33b *DESCRIPTION
+8cd5cb01d9b9b5964e3caed9e9eca30e *DESCRIPTION
 51fa22d50612d4266ccbe7472e61c124 *LICENSE
 dc21c19f0d6968ee25d441b2cf46017d *NAMESPACE
-7b3fc410d8a069968739dc1d9338571d *NEWS.md
+492adc645f894e6d787ccb74dca2281b *NEWS.md
 247b068f82864a48b5e801bc4a0940e0 *R/accbaseballr-package.R
 5454d24a16dcd6259a403f7f62f911d2 *R/data-batting.R
 b43f1c23ef236a4905a6d60ed941cd86 *R/data-pitching.R
@@ -9,10 +9,10 @@ b43f1c23ef236a4905a6d60ed941cd86 *R/data-pitching.R
 6eb9b6cd43bd75f881d44ab0b759eb6f *R/data.R
 37d52bd74cbcd102e7f4eb23fab8bef7 *R/league_context.R
 b44c841b75abf88b2a0f7a13780b0039 *README.md
-5a07cff555ffe86e4f55799bff534459 *data/batting.rda
-72885dc69c28be2e5a6b12d078b0d970 *data/league_context.rda
-ea561dc9731f68db283f397719d37691 *data/pitching.rda
-cbacbfe61e751fb0c589339887b33449 *data/players.rda
+f71b04a4288f441ce3a90dddd8886c5e *data/batting.rda
+15c4b7a589e1c21f40cea79b8d8f7672 *data/league_context.rda
+60dd960e4fcf482f34386b5142263341 *data/pitching.rda
+db284837f9f243c681562e7ecb3da295 *data/players.rda
 999c5f834cc08c2ddcb66e237dba38f7 *man/accbaseballr.Rd
 ac5636131e9d35aa5b1726e25e02ad29 *man/batting.Rd
 2843594baf7165e2f3bb1c00b838226c *man/league_context.Rd
